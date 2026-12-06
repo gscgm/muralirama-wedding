@@ -1,127 +1,55 @@
 <!DOCTYPE html>
-<html lang="te">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>మురళీ కృష్ణ ❤️ రమా దేవి</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700;900&family=Tiro+Devanagari+Telugu&display=swap" rel="stylesheet">
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M & R Wedding</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;700&family=Playfair+Display:ital@1&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Noto Sans Telugu','Tiro Devanagari Telugu',sans-serif;background:#FDF6E9;color:#3a1a0a;text-align:center}
-.wrap{max-width:440px;margin:0 auto;background:#FFFEF7;border:2px solid #D4AF37;min-height:100vh;padding:22px 18px 30px;box-shadow:0 0 0 4px #FFFEF7,0 0 0 5px #E8C97A}
-.ganesh{font-size:52px;line-height:1}
-.ganesh-sub{color:#8B1A1A;font-size:26px;font-weight:900;margin-top:10px}
-.names{font-size:48px;line-height:1.25;font-weight:900;color:#8A6A1F;margin:20px 0 4px}
-.names span{font-size:34px;color:#8B1A1A;display:block;margin:4px 0}
-.divider{display:flex;align-items:center;gap:10px;color:#8A6A1F;font-size:15px;font-weight:700;margin:18px 0 12px;justify-content:center}
-.divider:before,.divider:after{content:"";height:1px;background:#D4AF37;flex:1}
-.date{color:#8B1A1A;font-weight:700;font-size:16px;line-height:1.7}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Poppins,Arial,sans-serif;background:#FFF3D6;text-align:center;color:#3a1a0a}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
+@keyframes twinkle{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes fall{0%{transform:translateY(-20px) rotate(0deg)}100%{transform:translateY(100vh) rotate(360deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,164,74,.6)}70%{box-shadow:0 0 0 16px rgba(201,164,74,0)}100%{box-shadow:0 0 0 0 rgba(201,164,74,0)}}
+@keyframes hand{0%,100%{transform:translate(0,0)}50%{transform:translate(-3px,3px) scale(.9)}}
+.landing{min-height:100vh;max-width:440px;margin:auto;background:#FFFEF7;border:2px solid #D4AF37;padding:14px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.frame{border:2px solid #B9973F;border-radius:190px 190px 14px 14px;padding:28px 16px 22px;background:#fff;box-shadow:0 0 0 6px #FFFEF7,0 0 0 7px #D4AF37;position:relative}
+.frame:before{content:"";position:absolute;inset:10px;border:1px solid #D4AF37;border-radius:180px 180px 8px 8px;pointer-events:none}
+.frame h1{font-family:'Great Vibes',cursive;font-size:110px;line-height:1;color:#4A2E0A;text-shadow:2px 2px 0 #FFE9A8}
+.frame h1 span{font-size:60px;color:#B9973F}
+.title{font-family:'Cormorant Garamond',serif;font-size:23px;letter-spacing:5px;font-weight:600;color:#4A2E0A}
+.sub{font-size:10px;letter-spacing:2px;color:#8A6A1F;margin-top:8px;line-height:1.6}
+.line{display:flex;align-items:center;gap:10px;color:#B9973F;margin:14px 0}
+.line:before,.line:after{content:"";flex:1;height:1.5px;background:#D4AF37}
+.cdate{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:#4A2E0A}
+.cloc{font-size:12px;color:#8A6A1F;margin-top:6px}
+.couple{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;margin-top:14px;color:#4A2E0A}
+.heart{display:inline-block;animation:beat 1.4s infinite}
+.click{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;margin-top:18px}
+.seal{display:flex;align-items:center;gap:12px;justify-content:center;margin-top:14px}
+.seal:before,.seal:after{content:"";width:50px;height:1.5px;background:#B9973F}
+.btn-seal{width:84px;height:84px;border-radius:50%;border:3px solid #B9973F;background:#FFF9E3;font-size:36px;display:flex;align-items:center;justify-content:center;position:relative;text-decoration:none;animation:pulse 1.6s infinite}
+.btn-seal i{position:absolute;bottom:2px;right:2px;font-size:22px;font-style:normal;animation:hand .9s infinite}
+.spark{position:absolute;color:#D4AF37;animation:twinkle 1.8s infinite;pointer-events:none}
+.petal{position:absolute;top:-10px;animation:fall linear infinite;pointer-events:none}
+.box{max-width:440px;margin:auto;background:#FFFEF7;border:2px solid #D4AF37;padding:14px 14px 30px}
+.names{font-family:'Great Vibes',cursive;font-size:56px;line-height:1;color:#8A6A1F;margin:18px 0 10px;text-shadow:1px 1px 0 #FFE9A8}
+.names span{font-size:40px}
+.div{display:flex;align-items:center;gap:10px;color:#8A6A1F;font-weight:600;font-size:14px;margin:18px 0 12px;justify-content:center}
+.div:before,.div:after{content:"";flex:1;height:1px;background:#D4AF37}
+.date{color:#8B1A1A;font-weight:700;font-size:15px;line-height:1.6}
 .count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.cbox{border:1.5px solid #C9A44A;border-radius:6px;padding:14px 4px;background:#FFFEF7;position:relative}
-.cbox:before{content:"";position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:14px;height:8px;background:#8B1A1A;clip-path:polygon(50% 0,100% 100%,0 100%)}
-.cbox b{font-size:30px;color:#8B1A1A;font-weight:900;display:block;line-height:1}
-.cbox small{font-size:12px;color:#8B1A1A;font-weight:700}
-.event{border:1.5px solid #C9A44A;border-radius:8px;padding:16px;display:flex;align-items:center;gap:14px;margin:12px 0;text-align:left;background:white}
-.event .icon{font-size:36px;width:52px;text-align:center;flex-shrink:0}
-.event h3{color:#8B1A1A;font-size:20px}
-.event p{font-size:14px;color:#333;margin-top:2px;line-height:1.5}
-.event .dot{margin-left:auto;color:#D4AF37}
-.fam{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:14px 0}
-.fam>div{padding:10px}
-.fam>div:first-child{border-right:1px solid #E8C97A}
-.fam h4{color:#8A6A1F;font-size:15px;font-weight:700}
-.fam p{font-size:13px;line-height:1.7;margin-top:6px;color:#333}
-.bless{border:1.5px solid #E8C97A;border-radius:12px;padding:18px;margin:12px 0;background:#FFF9E3}
-.bless h3{color:#8B1A1A;font-size:19px}
-.bless p{font-size:15px;line-height:1.9;color:#333;margin-top:10px;font-weight:600}
-.venue-sec{font-size:14px;line-height:1.7}
-.venue-sec b{color:#8A6A1F}
-.btn-row{display:flex;gap:10px;margin-top:18px}
-.btn{flex:1;padding:13px 8px;border-radius:25px;font-weight:700;font-size:14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
-.btn-green{background:#1A8A4A;color:white}
-.btn-white{background:white;color:#8A6A1F;border:1.5px solid #C9A44A}
-.card{border:1.5px solid #E8C97A;border-radius:10px;padding:16px;margin:12px 0;text-align:left;background:white}
-.card h3{color:#8B1A1A}
-.card p{font-size:14px;line-height:1.9;color:#555;margin-top:6px}
-.card a{color:#8B1A1A;font-weight:700;text-decoration:none}
-.footer{margin-top:20px;font-size:13px;color:#8A6A1F;line-height:1.7}
-</style>
-</head>
-<body>
-<div class="wrap">
-
-  <div class="ganesh">🙏<br><span style="font-size:36px">🕉️</span></div>
-  <div class="ganesh-sub">శ్రీ గణేశాయ నమః</div>
-  <p style="font-size:13px;color:#8A6A1F;margin-top:4px">పెద్దల ఆశీస్సులతో • బంధుమిత్రుల సమక్షంలో</p>
-
-  <div class="names">మురళీ కృష్ణ<span>❤️</span>రమా దేవి</div>
-  <p style="margin-top:8px;color:#555;font-size:14px">మా వివాహ మహోత్సవానికి మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నాము</p>
-
-  <div class="divider">✦ 🌼 ✦</div>
-  <div class="date">26 ఫిబ్రవరి 2027 • తెల్లవారుజాము 3:00 గంటలు<br>గోర్లె పేట, రణస్థలం</div>
-
-  <div class="divider">వివాహానికి ఇంకా</div>
-  <div class="count">
-    <div class="cbox"><b id="d">00</b><small>రోజులు</small></div>
-    <div class="cbox"><b id="h">00</b><small>గంటలు</small></div>
-    <div class="cbox"><b id="m">00</b><small>నిమిషాలు</small></div>
-    <div class="cbox"><b id="s">00</b><small>సెకన్లు</small></div>
-  </div>
-
-  <div class="divider">🌼 కార్యక్రమ వివరాలు</div>
-
-  <div class="event"><div class="icon">🌼</div><div><h3>పసుపు - హల్దీ</h3><p>24 ఫిబ్రవరి • గోర్లె పేట</p></div><div class="dot">◆</div></div>
-  <div class="event"><div class="icon">🪔</div><div><h3>రిసెప్షన్</h3><p>25 ఫిబ్రవరి • గోర్లె పేట</p></div><div class="dot">◆</div></div>
-  <div class="event"><div class="icon">🛕</div><div><h3>ముహూర్తం - పెళ్లి</h3><p>26 ఫిబ్రవరి • 3:00 గంటలు • గోర్లె పేట, రణస్థలం<br>జీలకర్ర బెల్లం & మంగళసూత్రధారణ</p></div><div class="dot">◆</div></div>
-  <div class="event"><div class="icon">🙏</div><div><h3>శ్రీ సత్యనారాయణ స్వామి వ్రతం</h3><p>26 ఫిబ్రవరి 2027 • గోర్లె పేట<br>వివాహానంతరం సత్యనారాయణ వ్రతం</p></div><div class="dot">◆</div></div>
-
-  <div class="divider">కుటుంబాలు</div>
-  <div class="fam">
-    <div><h4>వరుడి కుటుంబం</h4><p><b>కుమారుడు</b><br>దివంగత శ్రీ సూర్య నారాయణ<br>& శ్రీమతి చిన్న</p></div>
-    <div><h4>వధువు కుటుంబం</h4><p><b>కుమార్తె</b><br>శ్రీ స్వామి నాయుడు<br>& శ్రీమతి జయలక్ష్మి</p></div>
-  </div>
-
-  <div class="divider">బంధు మిత్రుల అభినందనలతో</div>
-  <div class="bless">
-    <h3>🙏 బంధు మిత్రుల అభినందనలతో 🙏</h3>
-    <p>
-      గొర్లె అప్పల నాయుడు<br>
-      గొర్లె లక్ష్ము నాయుడు<br>
-      చిన్న రాము నాయుడు<br>
-      మహంతి తవిటి నాయుడు<br>
-      మరియు శ్రేయభిలాషులు
-    </p>
-  </div>
-
-  <div class="divider">వేదిక</div>
-  <div class="venue-sec">📍 <b>గోర్లె పేట, కృష్ణాపురం, రణస్థలం</b><br>విజయనగరం జిల్లా, ఆంధ్రప్రదేశ్<br><a href="https://www.google.com/maps/search/?api=1&query=Gorle+Peta+Krishnapuram+Ranastalam+Andhra+Pradesh" target="_blank" style="color:#8B1A1A;font-weight:700">📍 గూగుల్ మ్యాప్స్ లో చూడండి →</a></div>
-
-  <div class="card">
-    <h3>సంప్రదించండి</h3>
-    <p>
-      <a href="tel:+919441382846">📞 పెద్ద బావ గారు: 94413 82846</a><br>
-      <a href="tel:+918886939456">📞 బావగారు: 88869 39456</a><br>
-      <a href="tel:+918466026335">📞 అన్నయ్య: 84660 26335</a><br>
-      దయచేసి మీ రాకను తెలియజేయండి.
-    </p>
-  </div>
-
-  <div class="btn-row">
-    <a class="btn btn-green" href="https://wa.me/919441382846?text=%E0%B0%A8%E0%B0%AE%E0%B0%B8%E0%B1%8D%E0%B0%95%E0%B0%BE%E0%B0%B0%E0%B0%82%2C%20%E0%B0%AA%E0%B1%86%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%BF%E0%B0%95%E0%B0%BF%20%E0%B0%B5%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%BE%E0%B0%A8%E0%B1%81">💬 వాట్సాప్ లో తెలియజేయండి</a>
-    <a class="btn btn-white" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Murali+Krishna+%26+Rama+Devi+Wedding&dates=20270225T213000Z/20270226T013000Z&details=Muhurtham+at+Gorle+Peta+Ranastalam&location=Gorle+Peta+Krishnapuram+Ranastalam" target="_blank">📅 క్యాలెండర్ లో చేర్చండి</a>
-  </div>
-
-  <div class="footer">🕉️ శ్రీ గణేశాయ నమః 🙏<br>మురళీ కృష్ణ ❤️ రమా దేవి • 26 • 02 • 2027<br>మీ రాకే మాకు అత్యంత విలువైన బహుమతి</div>
-
-</div>
-
-<script>
-const target=new Date("2027-02-26T03:00:00+05:30").getTime();
-setInterval(()=>{let diff=target-new Date().getTime();if(diff<0)diff=0;
-document.getElementById("d").innerText=String(Math.floor(diff/(1000*60*60*24))).padStart(2,'0');
-document.getElementById("h").innerText=String(Math.floor((diff%(1000*60*60*24))/(1000*60*60))).padStart(2,'0');
-document.getElementById("m").innerText=String(Math.floor((diff%(1000*60*60))/(1000*60))).padStart(2,'0');
-document.getElementById("s").innerText=String(Math.floor((diff%(1000*60))/1000)).padStart(2,'0');},1000);
-</script>
-</body>
-</html>
+.cbox{border:1.5px solid #C9A44A;border-radius:8px;padding:14px 4px;background:#FFFEF7;animation:floatY 3s infinite}
+.cbox b{font-size:30px;color:#8B1A1A;display:block;line-height:1}
+.cbox small{font-size:11px;color:#8B1A1A}
+.ev{border:1.5px solid #C9A44A;border-radius:10px;padding:14px;display:flex;gap:12px;align-items:center;margin:10px 0;text-align:left;background:#fff}
+.ev .ic{font-size:34px;width:48px;text-align:center}
+.ev h3{color:#8B1A1A;margin:0;font-size:19px}.ev p{font-size:13px;margin:4px 0 0;color:#333;line-height:1.5}
+.fam{border:1.5px solid #C9A44A;border-radius:12px;padding:16px;margin:10px 0;background:#fff;text-align:left}
+.fam h3{color:#8B1A1A;margin:0}.fam p{font-size:14px;line-height:1.9;color:#333;margin-top:8px}.fam b{color:#8A6A1F}
+.card{border:1.5px solid #E8C97A;border-radius:10px;padding:14px;margin:10px 0;text-align:left;background:#fff}
+.card h3{color:#8B1A1A;margin:0}.card p{font-size:14px;line-height:1.9;color:#555;margin-top:6px}.card a{color:#8B1A1A;font-weight:700;text-decoration:none}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 8px;border-radius:25px;font-weight:700;font-size:14px;text-decoration:none;margin:8px 0}
+.green{background:#1A8A4A;color:#fff}.white{background:#fff;color:#8A6A1F;border:1.5px solid #C9A44A}
+.row{display:flex;gap:10px}.row .btn{flex:1}
+.foot{margin-top:20px;font-size:12px;color:#8A6A1F;line-height:1.7}
+</style></head
